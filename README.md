@@ -2,7 +2,7 @@
 
 ## 🎥 Video walkthrough: [watch on YouTube](https://youtu.be/2etgpgRRyD4)
 
-[![Watch the video walkthrough on YouTube](https://img.youtube.com/vi/2etgpgRRyD4/maxresdefault.jpg)](https://youtu.be/2etgpgRRyD4)
+[![Watch the video walkthrough on YouTube](https://img.youtube.com/vi/2etgpgRRyD4/hqdefault.jpg)](https://youtu.be/2etgpgRRyD4)
 
 **▶ https://youtu.be/2etgpgRRyD4**: full code walkthrough of all labs, with execution (5 min)
 
