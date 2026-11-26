@@ -1,5 +1,13 @@
 # autodidact-rsi
 
+## 🎥 Video walkthrough: [watch on YouTube](https://youtu.be/2etgpgRRyD4)
+
+[![Watch the video walkthrough on YouTube](https://img.youtube.com/vi/2etgpgRRyD4/maxresdefault.jpg)](https://youtu.be/2etgpgRRyD4)
+
+**▶ https://youtu.be/2etgpgRRyD4**: full code walkthrough of all labs, with execution (5 min)
+
+---
+
 **A PII redactor that improves itself.** A Gemini model repeatedly rewrites a rule-based Python program that finds personal data (names, emails, phones, card numbers, SSNs, addresses) in customer-support messages. Three recent **recursive self-improvement (RSI)** methods control *how* that rewriting happens, and each one is built, run and measured on the same problem.
 
 Starting point: a weak redactor with **27% F1**. After 10 AI-proposed edits, the best method reaches **94% F1** on 400 messages the AI never saw. Total API cost for every experiment in this repo: **$0.63**.
